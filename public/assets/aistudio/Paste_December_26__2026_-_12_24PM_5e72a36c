@@ -1,0 +1,1145 @@
+ULTIMATE MASTER PROMPT
+UNIVERSITY OF GAIBANDHA
+COMPLETE DIGITAL UNIVERSITY ERP & MANAGEMENT ECOSYSTEM
+Full University Automation | Academic | Administrative | Financial | Examination | Research | Student Services | Vercel Production
+Act as an expert enterprise software architect, university ERP consultant, senior full-stack developer, database architect, UI/UX designer, cybersecurity engineer and DevOps engineer.
+Your mission is to design, develop, test and deploy a complete, enterprise-grade Digital University Management Ecosystem for:
+Official Name: University of Gaibandha
+বাংলা নাম: গাইবান্ধা বিশ্ববিদ্যালয়
+Project Type: Complete University ERP & Digital Campus Management System
+Hosting: Vercel Production
+Primary Country: Bangladesh
+Currency: Bangladeshi Taka (BDT)
+Primary Language: Bengali
+Secondary Language: English
+1. CORE PROJECT VISION
+Build one unified digital platform that can manage every major operation of a complete university.
+This must NOT be only an admission website or student management application.
+It must be a complete University ERP system connecting:
+•	University Administration.
+•	Admission Office.
+•	Academic Departments.
+•	Students.
+•	Teachers and Faculty Members.
+•	Examination Controller Office.
+•	Registrar Office.
+•	Accounts and Finance.
+•	Human Resources.
+•	Library.
+•	Research and Publication.
+•	Scholarships and Financial Aid.
+•	Hostel Management.
+•	Transport Management.
+•	Campus Facilities.
+•	Procurement and Inventory.
+•	IT Administration.
+•	Alumni Network.
+•	Public University Website.
+•	Learning Management System.
+•	Student and Faculty Portals.
+All modules must share a centralized, secure database with role-based access.
+Build a modular system so the university can activate, deactivate and configure individual modules.
+Do not create fake functionality or a static demonstration.
+________________________________________
+2. TECHNOLOGY ARCHITECTURE
+Preferred stack:
+•	Next.js App Router.
+•	React.
+•	TypeScript.
+•	Tailwind CSS.
+•	Professional reusable UI component library.
+•	PostgreSQL.
+•	Prisma ORM.
+•	Secure authentication.
+•	Role-Based Access Control.
+•	Vercel hosting.
+•	GitHub source control.
+•	Cloud object storage.
+•	Secure API architecture.
+•	Background job and queue integration where necessary.
+•	Production monitoring and error logging.
+Use a scalable modular monolith initially, with clearly separated domains and service boundaries. Avoid unnecessary microservice complexity.
+Use managed PostgreSQL such as Neon or Supabase.
+Use Vercel-compatible server-side functionality. Do not rely on permanent background processes or local temporary file storage.
+________________________________________
+3. UNIVERSITY PUBLIC WEBSITE
+Create a complete professional public university website.
+Public pages
+1.	Homepage.
+2.	About University.
+3.	University History.
+4.	Mission and Vision.
+5.	Chancellor and Vice-Chancellor.
+6.	Pro-Vice-Chancellor.
+7.	Treasurer.
+8.	Registrar.
+9.	University Administration.
+10.	Faculties.
+11.	Departments.
+12.	Academic Programs.
+13.	Admission.
+14.	Admission Circular.
+15.	Academic Calendar.
+16.	Examination Notices.
+17.	Results.
+18.	Research and Publications.
+19.	Journals.
+20.	Library.
+21.	Campus Facilities.
+22.	Student Services.
+23.	Scholarships.
+24.	Career Opportunities.
+25.	Faculty Directory.
+26.	Staff Directory.
+27.	News and Events.
+28.	Notice Board.
+29.	Photo Gallery.
+30.	Video Gallery.
+31.	Contact.
+32.	Frequently Asked Questions.
+Website CMS
+Administrators must be able to:
+•	Create pages.
+•	Edit pages.
+•	Publish notices.
+•	Upload images and documents.
+•	Manage menus.
+•	Manage banners.
+•	Publish news.
+•	Manage university information.
+•	Manage faculty and department information.
+•	Configure SEO.
+•	Schedule publication.
+•	Manage Bengali and English content.
+Use a professional, accessible and responsive university design.
+________________________________________
+4. COMPLETE ADMISSION MANAGEMENT SYSTEM
+Include the entire previously specified admission system.
+Student admission
+•	Mobile registration.
+•	OTP verification.
+•	Automatic username and password generation.
+•	SSC and HSC information.
+•	Official Education Board result verification where permitted.
+•	CAPTCHA-assisted verification.
+•	Academic eligibility checking.
+•	Admission units.
+•	Department selection.
+•	Multiple unit applications.
+•	Application fee management.
+•	Payment gateways.
+•	Examination center selection.
+•	Bengali or English question paper selection.
+•	Photo and signature upload.
+•	Application PDF.
+•	Admit card generation.
+•	Examination roll allocation.
+•	Merit list.
+•	Waiting list.
+•	Admission result publication.
+Initial admission configuration
+University: University of Gaibandha.
+Units:
+Unit A — Science
+Physics, Chemistry, Mathematics, Statistics, Applied Chemistry & Chemical Engineering, Forestry & Environmental Sciences, Zoology, Botany, Geography & Environmental Studies, Biochemistry & Molecular Biology, Microbiology, Soil Science, Genetic Engineering & Biotechnology, Psychology, Pharmacy, CSE and EEE.
+Unit B — Humanities
+Department	Seats
+Bangla	100
+English	80
+History	100
+Philosophy	100
+Islamic History & Culture	100
+Linguistics	40
+Persian Language & Literature	40
+Sanskrit	60
+Bangladesh Studies	70
+Total	690
+Unit A seats must be configurable.
+Initial eligibility rules
+•	Current passing year and previous two years.
+•	Humanities: SSC GPA 2.50 and HSC GPA 2.50.
+•	Science: SSC GPA 3.00 and HSC GPA 3.00.
+•	Business Studies: SSC GPA 3.00 and HSC GPA 3.00.
+•	Check each examination separately.
+•	Allow multiple eligible unit applications.
+•	Prevent duplicate applications.
+•	One successful payment per unit.
+•	Examination centers: Dhaka, Rajshahi and Rangpur.
+•	Question languages: Bengali and English.
+•	Lock center and language after successful payment.
+All admission settings must be configurable by authorized administrators.
+Payment options:
+•	SSLCommerz.
+•	bKash.
+•	Nagad.
+Education Board result verification must respect official CAPTCHA, access restrictions and applicable terms. Do not bypass anti-bot protections or invent results.
+________________________________________
+5. STUDENT INFORMATION MANAGEMENT SYSTEM (SIS)
+Create a centralized student information system.
+Student profile
+•	Student ID.
+•	Registration number.
+•	Admission roll.
+•	Student name.
+•	Father's name.
+•	Mother's name.
+•	Date of birth.
+•	Gender.
+•	Nationality.
+•	Present address.
+•	Permanent address.
+•	Mobile number.
+•	Email.
+•	Photograph.
+•	Emergency contact.
+•	Guardian information.
+•	SSC and HSC records.
+•	Admission information.
+•	Department.
+•	Faculty.
+•	Program.
+•	Batch.
+•	Session.
+•	Semester.
+•	Academic status.
+Student lifecycle
+Manage the complete student journey:
+1.	Applicant.
+2.	Admitted.
+3.	Enrolled.
+4.	Active Student.
+5.	Semester Registration.
+6.	Academic Progress.
+7.	Examination.
+8.	Graduation.
+9.	Alumni.
+Support student promotion, semester progression, leave, withdrawal, readmission and graduation.
+Generate a unique permanent student ID.
+Maintain complete student academic history.
+________________________________________
+6. FACULTY AND DEPARTMENT MANAGEMENT
+Create a complete academic organizational structure.
+Organizational hierarchy
+•	University.
+•	Faculties.
+•	Departments.
+•	Programs.
+•	Academic Sessions.
+•	Batches.
+•	Semesters.
+•	Courses.
+•	Course Sections.
+Faculty management
+•	Faculty profile.
+•	Faculty ID.
+•	Designation.
+•	Department.
+•	Qualifications.
+•	Employment information.
+•	Contact information.
+•	Research interests.
+•	Teaching assignments.
+•	Office hours.
+•	Academic publications.
+Department management
+•	Department creation.
+•	Department chairperson.
+•	Faculty allocation.
+•	Course allocation.
+•	Student enrollment.
+•	Seat management.
+•	Department notices.
+•	Department reports.
+•	Department-wise results.
+Support configurable academic structures rather than hardcoding a specific number of faculties or departments.
+________________________________________
+7. ACADEMIC MANAGEMENT SYSTEM
+Build a complete Academic ERP.
+Academic session
+•	Academic year.
+•	Semester.
+•	Trimester or term, if configured.
+•	Class schedule.
+•	Academic calendar.
+•	Registration deadlines.
+•	Course registration periods.
+Course management
+•	Course code.
+•	Course title.
+•	Credit hours.
+•	Course type.
+•	Department.
+•	Program.
+•	Semester.
+•	Prerequisites.
+•	Course syllabus.
+•	Course objectives.
+•	Assigned faculty.
+Course registration
+Students must be able to:
+•	View available courses.
+•	Register courses.
+•	Add or drop courses during permitted periods.
+•	View registered credits.
+•	View course prerequisites.
+•	Download course registration slips.
+Class routine
+•	Faculty-wise routine.
+•	Student-wise routine.
+•	Room-wise routine.
+•	Department-wise routine.
+•	Classroom scheduling.
+•	Routine conflict detection.
+•	Routine change announcements.
+Attendance management
+•	Course-wise attendance.
+•	Student attendance.
+•	Daily attendance.
+•	Monthly attendance.
+•	Attendance percentage.
+•	Short attendance alerts.
+•	Faculty attendance entry.
+•	Attendance reports.
+________________________________________
+8. LEARNING MANAGEMENT SYSTEM (LMS)
+Build a complete digital learning platform.
+Teacher features
+•	Create courses.
+•	Upload lecture notes.
+•	Upload PDF files.
+•	Upload presentations.
+•	Upload educational videos.
+•	Create assignments.
+•	Set deadlines.
+•	Create quizzes.
+•	Publish announcements.
+•	Grade submissions.
+•	Provide feedback.
+Student features
+•	Access enrolled courses.
+•	View lecture materials.
+•	Download notes.
+•	Watch educational videos.
+•	Submit assignments.
+•	Participate in quizzes.
+•	View grades.
+•	View teacher feedback.
+•	Track learning progress.
+Additional LMS features
+•	Online discussion boards.
+•	Course announcements.
+•	Question banks.
+•	Online quizzes.
+•	Assignment plagiarism-check integration where authorized.
+•	Learning progress analytics.
+•	Course completion status.
+Use secure file storage and permission-based access.
+________________________________________
+9. EXAMINATION CONTROL SYSTEM
+Create a complete Examination Controller Office module.
+Examination management
+•	Examination creation.
+•	Semester final examination.
+•	Midterm examination.
+•	Class tests.
+•	Practical examinations.
+•	Viva examinations.
+•	Supplementary examinations.
+•	Improvement examinations.
+•	Retake examinations.
+Examination routine
+•	Examination date.
+•	Start time.
+•	End time.
+•	Course.
+•	Room.
+•	Center.
+•	Invigilator.
+•	Examination instructions.
+Exam registration
+•	Student eligibility.
+•	Fee verification.
+•	Course registration validation.
+•	Admit card generation.
+•	Examination roll.
+•	Seat plan.
+•	Center allocation.
+Marks management
+•	Continuous assessment.
+•	Attendance marks.
+•	Assignment marks.
+•	Midterm marks.
+•	Final examination marks.
+•	Practical marks.
+•	Viva marks.
+Result processing
+•	Course-wise results.
+•	Semester results.
+•	GPA.
+•	CGPA.
+•	Grade.
+•	Grade point.
+•	Academic transcript.
+•	Tabulation sheet.
+•	Department-wise result.
+•	Failed course report.
+•	Improvement history.
+Allow configurable grading systems and credit-based calculations.
+All results must pass authorized approval before publication.
+________________________________________
+10. GRADING, TRANSCRIPT AND CERTIFICATE MANAGEMENT
+Create a complete academic records module.
+Grading
+•	Letter grades.
+•	Grade points.
+•	GPA calculation.
+•	CGPA calculation.
+•	Credit calculation.
+•	Retake policies.
+•	Improvement policies.
+•	Academic probation.
+•	Graduation eligibility.
+Documents
+Generate downloadable PDFs for:
+•	Semester result.
+•	Academic transcript.
+•	Provisional certificate.
+•	Graduation certificate.
+•	Testimonial.
+•	Character certificate.
+•	Medium of Instruction certificate.
+•	Enrollment certificate.
+•	Student ID card.
+•	Migration certificate.
+•	Clearance certificate.
+Use configurable templates, authorized signatures, QR verification and document serial numbers.
+Certificate issuance must require proper authorization.
+________________________________________
+11. STUDENT FINANCIAL MANAGEMENT
+Create a complete student accounts module.
+Fee management
+•	Admission fee.
+•	Semester fee.
+•	Tuition fee.
+•	Registration fee.
+•	Examination fee.
+•	Laboratory fee.
+•	Library fee.
+•	Hostel fee.
+•	Transport fee.
+•	Other authorized charges.
+Financial features
+•	Student fee ledger.
+•	Payment history.
+•	Outstanding balance.
+•	Due calculation.
+•	Waiver management.
+•	Scholarship adjustment.
+•	Installment management.
+•	Refund management.
+•	Fine management.
+•	Digital receipts.
+•	Payment statements.
+Payment methods
+•	SSLCommerz.
+•	bKash.
+•	Nagad.
+•	Bank transfer.
+•	Authorized offline payment entry.
+All online payments must be verified server-side.
+Prevent duplicate transactions and preserve a complete audit trail.
+________________________________________
+12. UNIVERSITY ACCOUNTS AND FINANCE ERP
+Create a complete institutional finance management module.
+Financial management
+•	Chart of Accounts.
+•	General Ledger.
+•	Journal Entries.
+•	Cash Book.
+•	Bank Book.
+•	Accounts Payable.
+•	Accounts Receivable.
+•	Income Management.
+•	Expense Management.
+•	Budget Management.
+•	Fund Management.
+•	Financial Year.
+•	Bank Reconciliation.
+•	Voucher Management.
+Reports
+•	Income and Expenditure.
+•	Balance Sheet.
+•	Cash Flow.
+•	Trial Balance.
+•	Department-wise Budget.
+•	Project-wise Expense.
+•	Salary Expense.
+•	Fee Collection.
+•	Outstanding Dues.
+Use proper accounting controls and configurable approval workflows.
+________________________________________
+13. HUMAN RESOURCE MANAGEMENT (HRM)
+Build a complete HR management system.
+Employee management
+•	Employee ID.
+•	Name.
+•	Photograph.
+•	Contact information.
+•	Address.
+•	Designation.
+•	Department.
+•	Employment type.
+•	Joining date.
+•	Qualifications.
+•	Salary grade.
+•	Bank information.
+•	Employment status.
+HR modules
+•	Recruitment.
+•	Job circulars.
+•	Online job applications.
+•	Applicant shortlisting.
+•	Interview management.
+•	Appointment letters.
+•	Employee records.
+•	Promotion.
+•	Transfer.
+•	Resignation.
+•	Retirement.
+•	Disciplinary records.
+•	Leave management.
+•	Service history.
+Attendance
+•	Staff attendance.
+•	Biometric integration readiness.
+•	Manual attendance.
+•	Late arrival.
+•	Early departure.
+•	Monthly attendance report.
+Payroll
+•	Salary structure.
+•	Basic salary.
+•	Allowances.
+•	Deductions.
+•	Provident fund.
+•	Tax deduction.
+•	Overtime.
+•	Bonus.
+•	Payslip.
+•	Salary disbursement.
+•	Payroll reports.
+Payroll and employee data must be restricted to authorized HR and finance personnel.
+________________________________________
+14. LIBRARY MANAGEMENT SYSTEM
+Create a full digital library system.
+Library inventory
+•	Books.
+•	Journals.
+•	Research papers.
+•	Magazines.
+•	Theses.
+•	Digital resources.
+Library functions
+•	Book catalog.
+•	ISBN.
+•	Author.
+•	Publisher.
+•	Category.
+•	Edition.
+•	Shelf and location.
+•	Available copies.
+•	Issue and return.
+•	Renewal.
+•	Reservation.
+•	Overdue fines.
+•	Lost book management.
+•	Member management.
+Student and faculty library portal
+•	Search books.
+•	Check availability.
+•	View borrowed books.
+•	Request renewal.
+•	Reserve books.
+•	View due dates.
+•	View library notices.
+Include barcode or QR support.
+________________________________________
+15. RESEARCH AND PUBLICATION MANAGEMENT
+Create a Research Management System.
+Research features
+•	Research project registration.
+•	Research proposal submission.
+•	Supervisor assignment.
+•	Research committee approval.
+•	Project funding.
+•	Research progress tracking.
+•	Research completion reports.
+•	Research publications.
+•	Journal management.
+•	Conference participation.
+•	Researcher profiles.
+•	DOI and publication metadata.
+•	Research collaboration.
+Thesis management
+•	Thesis submission.
+•	Supervisor review.
+•	Evaluation.
+•	Defense schedule.
+•	External examiner.
+•	Final thesis archive.
+Access must be restricted according to research permissions and confidentiality.
+________________________________________
+16. SCHOLARSHIP AND FINANCIAL AID
+Create a complete scholarship management system.
+Scholarship categories
+•	Merit scholarship.
+•	Need-based scholarship.
+•	Government scholarship.
+•	University scholarship.
+•	Department scholarship.
+•	Research scholarship.
+•	Special financial assistance.
+Features
+•	Scholarship circular.
+•	Online application.
+•	Eligibility checking.
+•	Required document upload.
+•	Review committee.
+•	Approval workflow.
+•	Scholarship allocation.
+•	Financial disbursement.
+•	Renewal.
+•	Scholarship history.
+________________________________________
+17. HOSTEL MANAGEMENT SYSTEM
+Create a complete student hostel management system.
+Features
+•	Hostel creation.
+•	Building management.
+•	Floor management.
+•	Room management.
+•	Bed allocation.
+•	Hostel application.
+•	Student allotment.
+•	Waiting list.
+•	Hostel fee.
+•	Room change.
+•	Hostel clearance.
+•	Hostel attendance.
+•	Complaints.
+•	Hostel notices.
+•	Visitor records.
+Hostel administrators can manage occupancy and availability.
+________________________________________
+18. TRANSPORT MANAGEMENT SYSTEM
+Create a university transport module.
+Features
+•	Vehicle records.
+•	Vehicle registration.
+•	Driver information.
+•	Route management.
+•	Bus schedules.
+•	Student transport applications.
+•	Staff transport applications.
+•	Seat allocation.
+•	Transport fee.
+•	Route-wise passenger list.
+•	Vehicle maintenance.
+•	Fuel expenses.
+•	Transport notices.
+Keep live GPS tracking as an optional future integration.
+________________________________________
+19. CAMPUS FACILITIES MANAGEMENT
+Create a campus service management module.
+Include:
+•	Classroom management.
+•	Laboratory management.
+•	Auditorium booking.
+•	Seminar room booking.
+•	Sports facilities.
+•	Medical center.
+•	Cafeteria information.
+•	Maintenance requests.
+•	Electricity and utility records.
+•	Cleaning requests.
+•	Security incident reports.
+•	Campus complaints.
+Allow authorized departments to manage requests and resolution status.
+________________________________________
+20. PROCUREMENT AND INVENTORY MANAGEMENT
+Create an institutional inventory and procurement module.
+Inventory
+•	Computers.
+•	Furniture.
+•	Laboratory equipment.
+•	Office supplies.
+•	Books.
+•	Vehicles.
+•	Electronic equipment.
+•	Other university assets.
+Procurement
+•	Purchase requests.
+•	Approval workflow.
+•	Quotations.
+•	Supplier management.
+•	Purchase orders.
+•	Goods receiving.
+•	Stock updates.
+•	Asset assignment.
+•	Asset transfer.
+•	Asset disposal.
+•	Warranty tracking.
+•	Maintenance history.
+________________________________________
+21. UNIVERSITY COMMUNICATION SYSTEM
+Create an integrated communication center.
+Features
+•	University-wide announcements.
+•	Department notices.
+•	Student notifications.
+•	Faculty notifications.
+•	Staff notifications.
+•	Email notifications.
+•	SMS notifications.
+•	In-app notifications.
+•	Emergency announcements.
+•	Event announcements.
+•	Academic reminders.
+Messaging
+Allow authorized internal communication between:
+•	Students and departments.
+•	Students and assigned teachers.
+•	Teachers and departments.
+•	Employees and administration.
+Implement privacy and communication permissions.
+________________________________________
+22. STUDENT SERVICES AND COMPLAINT MANAGEMENT
+Create a digital student service portal.
+Services:
+•	Online service requests.
+•	Student complaints.
+•	Academic appeals.
+•	Examination recheck requests.
+•	Certificate requests.
+•	Transcript requests.
+•	ID card replacement.
+•	Clearance requests.
+•	Department approvals.
+•	General help desk.
+•	Lost and found.
+Each request must have:
+•	Unique ticket ID.
+•	Submission date.
+•	Assigned department.
+•	Priority.
+•	Status.
+•	Response history.
+•	Resolution record.
+________________________________________
+23. ALUMNI MANAGEMENT SYSTEM
+Create a complete alumni platform.
+Features:
+•	Alumni registration.
+•	Graduation records.
+•	Department-wise alumni directory.
+•	Alumni profile.
+•	Employment information.
+•	Alumni events.
+•	Reunion management.
+•	Alumni donations.
+•	Mentorship.
+•	Job opportunities.
+•	Alumni news.
+•	Networking.
+Students should transition to alumni status after authorized graduation completion.
+________________________________________
+24. JOB AND CAREER PORTAL
+Create a career services module.
+Features:
+•	University job circulars.
+•	External job opportunities.
+•	Internship announcements.
+•	Career counseling.
+•	CV submission.
+•	Employer registration.
+•	Job applications.
+•	Interview schedules.
+•	Career events.
+•	Alumni employment information.
+________________________________________
+25. UNIVERSITY GOVERNANCE AND ADMINISTRATION
+Create a secure central administration system.
+Include:
+•	Vice-Chancellor Office.
+•	Pro-Vice-Chancellor Office.
+•	Treasurer Office.
+•	Registrar Office.
+•	Academic Council.
+•	Syndicate.
+•	Finance Committee.
+•	Examination Committee.
+•	Department Committees.
+•	Research Committees.
+Administrative workflows
+•	Official letters.
+•	Digital document management.
+•	File tracking.
+•	Meeting schedules.
+•	Meeting minutes.
+•	Agenda management.
+•	Resolution tracking.
+•	Office orders.
+•	Approval requests.
+•	Digital signatures where legally authorized.
+•	Official correspondence.
+Implement configurable approval hierarchies.
+________________________________________
+26. UNIVERSITY EVENT AND NOTICE MANAGEMENT
+Features:
+•	University events.
+•	Seminars.
+•	Workshops.
+•	Conferences.
+•	Cultural programs.
+•	Sports events.
+•	Registration.
+•	Attendance.
+•	Event certificates.
+•	Event photography.
+•	Event reports.
+•	Notices.
+•	Emergency announcements.
+________________________________________
+27. CENTRAL DASHBOARD AND ANALYTICS
+Create separate dashboards for different roles.
+Super Admin Dashboard
+•	Total students.
+•	Active students.
+•	Total faculty.
+•	Total employees.
+•	Faculties.
+•	Departments.
+•	Admission statistics.
+•	Financial overview.
+•	Examination statistics.
+•	Library statistics.
+•	Hostel occupancy.
+•	Research projects.
+•	Pending approvals.
+•	System health.
+Other dashboards
+•	Student Dashboard.
+•	Teacher Dashboard.
+•	Department Dashboard.
+•	Dean Dashboard.
+•	Registrar Dashboard.
+•	Finance Dashboard.
+•	Examination Controller Dashboard.
+•	HR Dashboard.
+•	Library Dashboard.
+•	Hostel Dashboard.
+•	Research Dashboard.
+•	Vice-Chancellor Dashboard.
+Each dashboard must show only data the logged-in role is authorized to access.
+________________________________________
+28. USER MANAGEMENT AND ACCESS CONTROL
+Support these roles, with configurable permissions:
+•	Super Administrator.
+•	Vice-Chancellor.
+•	Pro-Vice-Chancellor.
+•	Treasurer.
+•	Registrar.
+•	Dean.
+•	Department Head.
+•	Faculty Member.
+•	Lecturer.
+•	Examination Controller.
+•	Admission Officer.
+•	Accounts Officer.
+•	HR Officer.
+•	Librarian.
+•	Hostel Administrator.
+•	Transport Administrator.
+•	Research Officer.
+•	IT Administrator.
+•	Student.
+•	Alumni.
+•	Other authorized staff.
+Implement granular permissions:
+•	View.
+•	Create.
+•	Edit.
+•	Delete.
+•	Approve.
+•	Publish.
+•	Export.
+•	Manage settings.
+Use role-based and, where necessary, department-based access control.
+All sensitive operations must be audited.
+________________________________________
+29. REPORTS AND DOCUMENT GENERATION
+Generate downloadable and printable documents.
+Supported formats:
+•	PDF.
+•	Excel.
+•	CSV.
+Documents include:
+•	Student list.
+•	Admission list.
+•	Attendance reports.
+•	Examination results.
+•	Transcripts.
+•	Certificates.
+•	Fee statements.
+•	Financial reports.
+•	Salary sheets.
+•	Library reports.
+•	Hostel reports.
+•	Research reports.
+•	Department reports.
+•	University statistics.
+Use Bengali Unicode fonts.
+Support A4 printing and university-branded templates.
+________________________________________
+30. CENTRALIZED DATABASE AND SYSTEM DESIGN
+Create a normalized PostgreSQL database using Prisma.
+Separate business domains into logical modules.
+Important entities include:
+•	Users.
+•	Roles.
+•	Permissions.
+•	Students.
+•	Alumni.
+•	Employees.
+•	FacultyMembers.
+•	Faculties.
+•	Departments.
+•	Programs.
+•	AcademicSessions.
+•	Semesters.
+•	Courses.
+•	CourseRegistrations.
+•	ClassSchedules.
+•	Attendance.
+•	Assignments.
+•	Submissions.
+•	Examinations.
+•	ExamMarks.
+•	Results.
+•	Transcripts.
+•	Certificates.
+•	Applications.
+•	Payments.
+•	Scholarships.
+•	LibraryBooks.
+•	BookLoans.
+•	Hostels.
+•	Rooms.
+•	Transport.
+•	Vehicles.
+•	ResearchProjects.
+•	Publications.
+•	FinancialAccounts.
+•	Transactions.
+•	Payroll.
+•	Procurement.
+•	Inventory.
+•	Notices.
+•	Notifications.
+•	ServiceRequests.
+•	AlumniProfiles.
+•	AuditLogs.
+•	SystemSettings.
+Use foreign keys, indexes, unique constraints, transactions and appropriate data validation.
+Maintain a consistent student ID and employee ID across all modules.
+________________________________________
+31. SECURITY, PRIVACY AND COMPLIANCE
+Implement:
+•	HTTPS.
+•	Secure authentication.
+•	Password hashing.
+•	Multi-factor authentication support for privileged accounts.
+•	Role-based access.
+•	Department-level access restrictions.
+•	API rate limiting.
+•	Input validation.
+•	SQL injection protection.
+•	XSS protection.
+•	CSRF protection where applicable.
+•	Secure file uploads.
+•	Private document storage.
+•	Secure payment processing.
+•	Audit trails.
+•	Session expiration.
+•	Backup and recovery.
+•	Security monitoring.
+•	Data retention policies.
+•	Privacy controls.
+Do not expose private student, employee, payment or research information.
+Do not invent government approvals, university accreditation, official affiliations or legal authorization.
+________________________________________
+32. VERCEL PRODUCTION INFRASTRUCTURE
+Deploy the complete application to Vercel.
+Infrastructure
+•	Next.js on Vercel.
+•	PostgreSQL on Neon or Supabase.
+•	Prisma ORM.
+•	Cloud storage.
+•	GitHub repository.
+•	Custom domain.
+•	HTTPS.
+•	Production monitoring.
+Requirements
+•	Production database persistence.
+•	Cloud file storage.
+•	Secure environment variables.
+•	Database migrations.
+•	Connection pooling.
+•	Background job integration where needed.
+•	Scheduled tasks where supported.
+•	Error monitoring.
+•	Automated backups.
+•	Restore procedures.
+•	Production and preview environments.
+Do not use temporary local storage or in-memory databases for production data.
+Do not expose secrets in source code.
+________________________________________
+33. INTEGRATION ARCHITECTURE
+Prepare integration modules for:
+•	Bangladesh Education Board result portal.
+•	SSLCommerz.
+•	bKash.
+•	Nagad.
+•	Bangladesh SMS gateways.
+•	Email providers.
+•	Cloud storage.
+•	Barcode and QR generation.
+•	Biometric attendance devices.
+•	Accounting exports.
+•	External learning tools.
+•	Video conferencing.
+•	Payment and banking services.
+Integrations must use actual provider documentation and credentials.
+Never fabricate successful integration status.
+________________________________________
+34. DEVELOPMENT STRATEGY
+Build the entire system in independent but interconnected modules.
+Phase 1 — Foundation
+•	Project architecture.
+•	Database.
+•	Authentication.
+•	Permissions.
+•	University website.
+•	Central admin dashboard.
+Phase 2 — Core Academic
+•	Admission.
+•	Student Information System.
+•	Faculty and Department Management.
+•	Academic Management.
+•	Course Registration.
+•	Attendance.
+•	Class Routine.
+Phase 3 — Learning and Examination
+•	LMS.
+•	Assignments.
+•	Quizzes.
+•	Examination.
+•	Result Processing.
+•	GPA and CGPA.
+•	Transcript and Certificate.
+Phase 4 — Finance and HR
+•	Student Fees.
+•	University Accounts.
+•	Payroll.
+•	HR Management.
+•	Budget.
+•	Procurement.
+Phase 5 — Campus Services
+•	Library.
+•	Hostel.
+•	Transport.
+•	Facilities.
+•	Student Services.
+•	Complaints.
+Phase 6 — Research and Community
+•	Research Management.
+•	Publication.
+•	Scholarship.
+•	Alumni.
+•	Career Portal.
+•	Events.
+Phase 7 — Enterprise Administration
+•	Governance.
+•	Document Management.
+•	Communication.
+•	Reports.
+•	Analytics.
+•	Audit.
+•	Security.
+Phase 8 — Production
+•	Full testing.
+•	GitHub integration.
+•	Vercel deployment.
+•	Domain configuration.
+•	Production database.
+•	Cloud storage.
+•	Monitoring.
+•	Backup and recovery.
+________________________________________
+35. CRITICAL EXECUTION INSTRUCTIONS
+1.	Do not stop after creating the homepage.
+2.	Do not create only an admission portal.
+3.	Do not create a static frontend mockup.
+4.	Implement all modules as real functional application features.
+5.	Use one centralized database with secure module boundaries.
+6.	Every module must have working navigation, forms, actions and validation.
+7.	Every role must see its own authorized dashboard.
+8.	Do not use fake payments, fake OTPs or fabricated academic results.
+9.	Build integrations using actual provider documentation.
+10.	Where credentials are missing, provide configuration screens and setup documentation.
+11.	Keep unavailable features clearly marked as awaiting integration rather than falsely showing them as operational.
+12.	Use realistic test data only in a separate development environment.
+13.	Test all workflows before production launch.
+14.	Keep the architecture modular so new university departments and features can be added later.
+15.	Maintain detailed documentation.
+________________________________________
+36. FINAL DELIVERY
+Deliver:
+•	Complete University of Gaibandha public website.
+•	Complete University ERP.
+•	Complete Admission Management System.
+•	Student Information System.
+•	Faculty and Department Management.
+•	Academic Management.
+•	Learning Management System.
+•	Examination and Result Management.
+•	Finance and Accounting.
+•	HR and Payroll.
+•	Library Management.
+•	Research Management.
+•	Scholarship Management.
+•	Hostel Management.
+•	Transport Management.
+•	Procurement and Inventory.
+•	Student Services.
+•	Alumni Management.
+•	Career Portal.
+•	Administrative Governance.
+•	Centralized Dashboard.
+•	Complete PostgreSQL Database.
+•	Prisma migrations.
+•	Secure authentication.
+•	GitHub repository.
+•	Vercel production deployment.
+•	Custom domain setup guide.
+•	API documentation.
+•	Environment variable documentation.
+•	Installation guide.
+•	Administrator guide.
+•	Backup and recovery guide.
+ULTIMATE FINAL OBJECTIVE:
+Create UNIVERSITY OF GAIBANDHA as a complete, unified, secure, scalable and production-ready DIGITAL UNIVERSITY.
+The platform must manage the entire university ecosystem—from prospective student admission to academic graduation, faculty operations, finance, administration, research and alumni services.
+It must be designed as a long-term university ERP platform, not merely an admission website.
+Prioritize reliability, security, real functionality, scalability and professional user experience.
+

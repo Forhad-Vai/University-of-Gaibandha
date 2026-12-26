@@ -1,0 +1,276 @@
+// University of Gaibandha (গাইবান্ধা বিশ্ববিদ্যালয়)
+// Prisma Schema Reference for Vercel + Next.js App Router + Supabase / Neon PostgreSQL
+// NOTE: Keep synced with database/supabase_schema.sql when migrating to Next.js/Prisma.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id              String     @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  authProviderUid String?    @unique @map("auth_provider_uid")
+  email           String     @unique
+  phone           String?    @unique
+  fullNameBn      String     @map("full_name_bn")
+  fullNameEn      String     @map("full_name_en")
+  preferredLang   String     @default("bn") @map("preferred_lang")
+  status          String     @default("PENDING_ASSIGNMENT")
+  mfaEnforced     Boolean    @default(false) @map("mfa_enforced")
+  createdAt       DateTime   @default(now()) @map("created_at")
+  updatedAt       DateTime   @updatedAt @map("updated_at")
+  userRoles       UserRole[]
+  auditLogs       AuditLog[]
+
+  @@map("users")
+}
+
+model Role {
+  id              String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code            String           @unique
+  nameBn          String           @map("name_bn")
+  nameEn          String           @map("name_en")
+  description     String?
+  isSystem        Boolean          @default(true) @map("is_system")
+  userRoles       UserRole[]
+  rolePermissions RolePermission[]
+
+  @@map("roles")
+}
+
+model Permission {
+  id              String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code            String           @unique
+  moduleCode      String           @map("module_code")
+  action          String
+  description     String?
+  rolePermissions RolePermission[]
+
+  @@map("permissions")
+}
+
+model RolePermission {
+  roleId       String     @map("role_id") @db.Uuid
+  permissionId String     @map("permission_id") @db.Uuid
+  role         Role       @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  permission   Permission @relation(fields: [permissionId], references: [id], onDelete: Cascade)
+
+  @@id([roleId, permissionId])
+  @@map("role_permissions")
+}
+
+model UserRole {
+  id           String      @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId       String      @map("user_id") @db.Uuid
+  roleId       String      @map("role_id") @db.Uuid
+  facultyId    String?     @map("faculty_id") @db.Uuid
+  departmentId String?     @map("department_id") @db.Uuid
+  user         User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  role         Role        @relation(fields: [roleId], references: [id], onDelete: Cascade)
+  faculty      Faculty?    @relation(fields: [facultyId], references: [id])
+  department   Department? @relation(fields: [departmentId], references: [id])
+
+  @@map("user_roles")
+}
+
+model SystemModule {
+  code       String   @id
+  nameBn     String   @map("name_bn")
+  nameEn     String   @map("name_en")
+  phase      Int
+  isEnabled  Boolean  @default(true) @map("is_enabled")
+  configJson Json     @default("{}") @map("config_json")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@map("system_modules")
+}
+
+model IntegrationConfig {
+  providerCode    String    @id @map("provider_code")
+  category        String
+  displayName     String    @map("display_name")
+  status          String    @default("AWAITING_CREDENTIALS")
+  requiredEnvKeys Json      @default("[]") @map("required_env_keys")
+  lastCheckedAt   DateTime? @map("last_checked_at")
+
+  @@map("integration_configs")
+}
+
+model AuditLog {
+  id            BigInt   @id @default(autoincrement())
+  actorUserId   String?  @map("actor_user_id") @db.Uuid
+  actorRoleCode String?  @map("actor_role_code")
+  action        String
+  entityType    String   @map("entity_type")
+  entityId      String?  @map("entity_id")
+  beforeJson    Json?    @map("before_json")
+  afterJson     Json?    @map("after_json")
+  createdAt     DateTime @default(now()) @map("created_at")
+  actor         User?    @relation(fields: [actorUserId], references: [id])
+
+  @@map("audit_logs")
+}
+
+model Faculty {
+  id          String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code        String       @unique
+  nameBn      String       @map("name_bn")
+  nameEn      String       @map("name_en")
+  status      String       @default("ACTIVE")
+  departments Department[]
+  userRoles   UserRole[]
+
+  @@map("faculties")
+}
+
+model Department {
+  id                String     @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  facultyId         String     @map("faculty_id") @db.Uuid
+  code              String     @unique
+  nameBn            String     @map("name_bn")
+  nameEn            String     @map("name_en")
+  admissionUnitCode String?    @map("admission_unit_code")
+  seatCapacity      Int        @default(0) @map("seat_capacity")
+  status            String     @default("ACTIVE")
+  faculty           Faculty    @relation(fields: [facultyId], references: [id])
+  programs          Program[]
+  students          Student[]
+  userRoles         UserRole[]
+
+  @@map("departments")
+}
+
+model Program {
+  id             String     @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  departmentId   String     @map("department_id") @db.Uuid
+  code           String     @unique
+  nameBn         String     @map("name_bn")
+  nameEn         String     @map("name_en")
+  degreeLevel    String     @map("degree_level")
+  totalCredits   Decimal    @default(120) @map("total_credits") @db.Decimal(5, 1)
+  totalSemesters Int        @default(8) @map("total_semesters")
+  department     Department @relation(fields: [departmentId], references: [id])
+  students       Student[]
+
+  @@map("programs")
+}
+
+model Student {
+  id              String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  studentIdNo     String           @unique @map("student_id_no")
+  registrationNo  String           @unique @map("registration_no")
+  departmentId    String           @map("department_id") @db.Uuid
+  programId       String           @map("program_id") @db.Uuid
+  fullNameBn      String           @map("full_name_bn")
+  fullNameEn      String           @map("full_name_en")
+  email           String
+  mobileNo        String           @map("mobile_no")
+  lifecycleStatus String           @default("ADMITTED") @map("lifecycle_status")
+  cgpa            Decimal          @default(0.00) @db.Decimal(3, 2)
+  earnedCredits   Decimal          @default(0.0) @map("earned_credits") @db.Decimal(5, 1)
+  department      Department       @relation(fields: [departmentId], references: [id])
+  program         Program          @relation(fields: [programId], references: [id])
+  invoices        StudentInvoice[]
+
+  @@map("students")
+}
+
+model StudentInvoice {
+  id               String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  invoiceNo        String           @unique @map("invoice_no")
+  studentId        String           @map("student_id") @db.Uuid
+  dueDate          DateTime         @map("due_date") @db.Date
+  subtotalPaisa    BigInt           @default(0) @map("subtotal_paisa")
+  waiverPaisa      BigInt           @default(0) @map("waiver_paisa")
+  scholarshipPaisa BigInt           @default(0) @map("scholarship_paisa")
+  finePaisa        BigInt           @default(0) @map("fine_paisa")
+  totalPaisa       BigInt           @default(0) @map("total_paisa")
+  paidPaisa        BigInt           @default(0) @map("paid_paisa")
+  status           String           @default("ISSUED")
+  student          Student          @relation(fields: [studentId], references: [id])
+  payments         StudentPayment[]
+
+  @@map("student_invoices")
+}
+
+model StudentPayment {
+  id           String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  receiptNo    String         @unique @map("receipt_no")
+  invoiceId    String         @map("invoice_id") @db.Uuid
+  method       String
+  gatewayTrxId String?        @unique @map("gateway_trx_id")
+  amountPaisa  BigInt         @map("amount_paisa")
+  status       String         @default("PENDING")
+  invoice      StudentInvoice @relation(fields: [invoiceId], references: [id])
+
+  @@map("student_payments")
+}
+
+model AdmissionCycle {
+  id             String          @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  circularNo     String          @unique @map("circular_no")
+  titleBn        String          @map("title_bn")
+  titleEn        String          @map("title_en")
+  passingYearMin Int             @map("passing_year_min")
+  passingYearMax Int             @map("passing_year_max")
+  status         String          @default("DRAFT")
+  units          AdmissionUnit[]
+
+  @@map("admission_cycles")
+}
+
+model AdmissionUnit {
+  id                  String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  cycleId             String         @map("cycle_id") @db.Uuid
+  unitCode            String         @map("unit_code")
+  nameBn              String         @map("name_bn")
+  nameEn              String         @map("name_en")
+  applicationFeePaisa BigInt         @default(0) @map("application_fee_paisa")
+  totalSeats          Int            @default(0) @map("total_seats")
+  cycle               AdmissionCycle @relation(fields: [cycleId], references: [id], onDelete: Cascade)
+
+  @@unique([cycleId, unitCode])
+  @@map("admission_units")
+}
+
+model ChartOfAccount {
+  id          String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  code        String       @unique
+  nameBn      String       @map("name_bn")
+  nameEn      String       @map("name_en")
+  accountType String       @map("account_type")
+  isActive    Boolean      @default(true) @map("is_active")
+  ledgerLines LedgerLine[]
+
+  @@map("chart_of_accounts")
+}
+
+model JournalEntry {
+  id          String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  voucherNo   String       @unique @map("voucher_no")
+  voucherType String       @map("voucher_type")
+  entryDate   DateTime     @map("entry_date") @db.Date
+  description String
+  status      String       @default("DRAFT")
+  lines       LedgerLine[]
+
+  @@map("journal_entries")
+}
+
+model LedgerLine {
+  id             String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  journalEntryId String         @map("journal_entry_id") @db.Uuid
+  accountId      String         @map("account_id") @db.Uuid
+  debitPaisa     BigInt         @default(0) @map("debit_paisa")
+  creditPaisa    BigInt         @default(0) @map("credit_paisa")
+  memo           String?
+  journalEntry   JournalEntry   @relation(fields: [journalEntryId], references: [id], onDelete: Cascade)
+  account        ChartOfAccount @relation(fields: [accountId], references: [id])
+
+  @@map("ledger_lines")
+}

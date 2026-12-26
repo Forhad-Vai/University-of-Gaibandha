@@ -1,0 +1,6 @@
+{
+  "name": "University of Gaibandha — Digital University ERP",
+  "description": "গাইবান্ধা বিশ্ববিদ্যালয় (University of Gaibandha) সম্পূর্ণ দ্বিভাষিক পাবলিক ওয়েবসাইট, ভর্তি ব্যবস্থাপনা, SIS, একাডেমিক, LMS, পরীক্ষা, ফাইন্যান্স, HR ও ক্যাম্পাস ERP সিস্টেম — Supabase PostgreSQL ও Vercel-কম্প্যাটিবল আর্কিটেকচার।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
